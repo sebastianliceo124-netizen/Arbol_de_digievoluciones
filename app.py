@@ -351,8 +351,8 @@ def on_choice_change():
 
 
 ABOUT_COHORT = (
-    "Estudiantes y aficionados que quieren explorar cómo evolucionan los Digimon "
-    "y comparar sus niveles, atributos y tipos."
+    "Estudiantes y aficionados que quieren explorar cuales son las digievoluciones de cada Digimon "
+    
 )
 
 
