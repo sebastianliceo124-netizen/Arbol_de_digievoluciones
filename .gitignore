@@ -1,0 +1,17 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+
+# Archivos compilados y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secretos locales de Streamlit (API keys, contraseñas, etc.)
+.streamlit/secrets.toml
+
+# Archivos temporales de sistema o editores
+.DS_Store
+Thumbs.db
+.vscode/
